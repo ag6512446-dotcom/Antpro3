@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Anthony Gabriel Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #020617;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 20px;
+      background: rgba(15, 23, 42, 0.8);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(10px);
+    }
+
+    nav a {
+      color: #94a3b8;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    header {
+      text-align: center;
+      padding: 100px 20px;
+      background: radial-gradient(circle at top, #1e293b, #020617);
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+    }
+
+    header p {
+      color: #94a3b8;
+      font-size: 1.3rem;
+      margin-top: 10px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      border-left: 4px solid #38bdf8;
+      padding-left: 10px;
+    }
+
+    .grid {
+      display: grid;
+      gap: 20px;
+    }
+
+    .card {
+      background: #0f172a;
+      padding: 20px;
+      border-radius: 12px;
+      transition: 0.3s;
+      border: 1px solid transparent;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border: 1px solid #38bdf8;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #64748b;
+    }
+
+    @media (max-width: 768px) {
+      .two-col {
+        grid-template-columns: 1fr;
+      }
+
+      header h1 {
+        font-size: 2.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#goals">Goals</a>
+</nav>
+
+<header>
+  <h1>Anthony Gabriel</h1>
+  <p>Future Electrician • Student • Driven to Build & Succeed</p>
+</header>
+
+<div class="container">
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>
+        I am an 18-year-old student based in Silver Spring, Maryland, currently attending
+        Springbrook High School with an expected graduation date of June 11, 2026.
+        I am focused on developing real-world skills, maintaining discipline, and preparing
+        for a long-term career in the electrical trade.
+      </p>
+    </div>
+  </section>
+
+  <section class="two-col">
+    <div>
+      <h2>Education</h2>
+      <div class="card">
+        <p><strong>Springbrook High School</strong></p>
+        <p>Graduation: June 2026</p>
+        <br>
+        <p><strong>College Acceptances:</strong></p>
+        <ul>
+          <li>Montgomery College</li>
+          <li>University of the District of Columbia (UDC)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="skills">
+      <h2>Skills</h2>
+      <div class="card">
+        <ul>
+          <li>Bilingual (English & Spanish)</li>
+          <li>Communication</li>
+          <li>Public Speaking</li>
+          <li>Project Management</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="card">
+      <p><strong>Front of House Attendant – Chick-fil-A</strong></p>
+      <p>
+        Delivered high-quality customer service in a fast-paced environment,
+        handled transactions, maintained organization, and ensured a positive
+        guest experience at all times.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Activities</h2>
+    <div class="card">
+      <ul>
+        <li>Soccer</li>
+        <li>Track and Field</li>
+        <li>Reading</li>
+        <li>Church Food Bank Volunteer</li>
+        <li>Babysitting</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="goals">
+    <h2>Future Goals</h2>
+    <div class="card">
+      <p>
+        My goal is to become a journeyman electrician and eventually build
+        my own electrical company. I am committed to gaining hands-on
+        experience, mastering the trade, and developing the discipline
+        required to run a successful business.
+      </p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2026 Anthony Gabriel</p>
+</footer>
+
+</body>
+</html>
